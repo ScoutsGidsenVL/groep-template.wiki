@@ -5,6 +5,14 @@ Scouts & Gidsen Vlaanderen heeft een website template gemaakt zodat je eenvoudig
 ## Website builder
 Nog nooit een website geschreven? HTML wat is dat? Dan is deze optie ideaal voor jouw! 
 
+### Google Sites
+https://sites.google.com
+
+Google Sites is een wiki- en webpagina-creatie tool van Google. We hebben van uit Scouts & Gidsen Vlaanderen een template voorzien dat je kan gebruiken. Je kan het template op deze URL bekijken: https://sites.google.com/view/groep-template
+
+Wil je hiermee starten? Stuur een mailtje naar ploeg.it@scoutsengidsenvlaanderen.be en wij zullen het template met je delen.
+
+
 ### JWL Webhosting
 https://www.mijn-website-maken.be
 
