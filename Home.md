@@ -12,16 +12,14 @@ Google Sites is een wiki- en webpagina-creatie tool van Google. We hebben van ui
 
 Wil je hiermee starten? Stuur een mailtje naar ploeg.it@scoutsengidsenvlaanderen.be en wij zullen het template met je delen.
 
-
-### JWL Webhosting
-https://www.mijn-website-maken.be
-
-
-### Combell
-https://www.combell.com/nl/sitebuilder
+<!--### JWL Webhosting-->
+<!--https://www.mijn-website-maken.be-->
 
 
-## Zelf hosten
+<!--### Combell-->
+<!--https://www.combell.com/nl/sitebuilder-->
+
+#  Zelf hosten
 https://www.scoutsengidsenvlaanderen.be/leiding/ondersteuning/groepsleiding/website-en-it/gratis-google-drive-voor-vzws
 
 Je kan zelf je website gratis hosten als je een VZW hebt! Je dient hier enkel via SOCIALware Azure credits aan te vragen.
