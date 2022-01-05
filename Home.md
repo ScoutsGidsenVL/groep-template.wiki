@@ -3,7 +3,7 @@
 Scouts & Gidsen Vlaanderen heeft een website template gemaakt zodat je eenvoudig zelf een website kunt maken. Op deze wiki vindt je alle info terug hoe je met deze template aan te slag kunt gaan.
 
 ## Website builder
-Nog nooit een website geschreven? HTML wat is dat? Dan is deze optie ideaal voor jouw! 
+Nog nooit een website geschreven? HTML wat is dat? Dan is deze optie ideaal voor jouw! We hebben hieronder een uitleg geschreven voor verschillende providers.
 
 ### JWL Webhosting
 https://www.mijn-website-maken.be
