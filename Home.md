@@ -7,6 +7,7 @@ Nog nooit een website geschreven? HTML wat is dat? Dan is deze optie ideaal voor
 
 ### JVL Webhosting
 https://www.mijn-website-maken.be
+🔧 
 
 Hiermee kan je eenvoudig zelf je website bouwen en beheren. Hoe beginnen? Simpel maak een nieuwe website aan en selecteer je template:
 
@@ -20,6 +21,7 @@ Kies voor de optie: "Importeer Iedere Website" en geef de volgende URL op: "http
 
 ### Google Sites
 https://sites.google.com
+🔧 
 
 Google Sites is een wiki- en webpagina-creatie tool van Google. We hebben van uit Scouts & Gidsen Vlaanderen een template voorzien dat je kan gebruiken. Je kan het template op deze URL bekijken: https://sites.google.com/view/groep-template
 
@@ -35,10 +37,12 @@ https://www.scoutsengidsenvlaanderen.be/leiding/ondersteuning/groepsleiding/webs
 Je kan zelf je website gratis hosten als je een VZW hebt! Je dient hier enkel via SOCIALware Azure credits aan te vragen.
 
 ### Statische website
+🔧🔧 
 https://azure.microsoft.com/en-us/services/app-service/static/#overview
 
 Via deze optie kan je zonder diepgaande infrastructuur kennis je website online zetten.
 
 ### CMS
+🔧🔧🔧 
 Ploeg IT kan je zeker mee helpen je stuurt ons best een mailtje!
 
